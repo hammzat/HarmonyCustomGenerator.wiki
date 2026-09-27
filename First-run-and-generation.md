@@ -16,6 +16,15 @@ A 4000 map takes about 5–10 minutes to generate, plus about a minute to render
 
 > Size and seed aren't in the mod config: they're set on the Generate tab of the launcher, or as server launch parameters by hand.
 
+## Mod folder outside the server (`-cgen.workspace`)
+By hand, the mod keeps its files (config, logs, maps, previews, your monuments) in the server folder. To keep them in another folder, as the launcher does, add `-cgen.workspace <folder>`:
+```bat
+RustDedicated.exe -batchmode -nographics -cgen.workspace "D:\CustomGenerator" +server.identity gen +server.worldsize 4000 +server.seed 12345 +server.level "Procedural Map"
+```
+- `HarmonyMods/CustomGenerator.dll` still has to be in the server's `HarmonyMods`: only the files go to the other folder.
+- The folder must exist. If it doesn't, the log shows `-cgen.workspace folder not found` and the files go to the server folder.
+- The launcher adds this parameter by itself, you don't need it there.
+
 ## Generation report
 At the end of every run the mod prints a summary to the log and saves it next to the map as `<map name>.report.txt`:
 

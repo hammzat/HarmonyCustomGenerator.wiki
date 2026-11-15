@@ -29,8 +29,14 @@ Each entry is a **group** of monuments, not a single monument. A group correspon
 | `monument/jungle_ruins` | Jungle Ruins | Jungle ruins |
 | `monument/underwater_lab` | Underwater Labs | Underwater labs |
 | `tunnel-entrance` | Tunnel Entrances | Underground railway entrances |
+| `monument/roadside` | Road Monuments | Along roads: gas stations, supermarkets, warehouses |
+| `monument/offshore` | Offshore Monuments | Oil rigs (small and large) |
 | `mountain` | Mountains | Mountains |
 | `unique_environment/...` | Canyons, Lakes, Oasis, Jungle Swamps | Unique environment |
+
+**Oil rigs and roadside monuments** take the same group fields. Their placers work a bit differently:
+- Offshore: each candidate prefab gets one spot, so for more rigs than there are prefabs add copies: `"TargetCount": 6, "PrefabCopies": { "oilrig_1": 3, "oilrig_2": 3 }`. `MinDistanceSameType` is the distance between rigs; the filter and the distance modes don't apply.
+- Roadside: they need free room along a road, so they can place fewer than asked even in vanilla. The report shows what wasn't placed.
 
 This list comes from the current Rust version and may change. The up-to-date list is always the one in your `MonumentList` after auto-detection.
 

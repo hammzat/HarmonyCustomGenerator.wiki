@@ -64,3 +64,12 @@ Warnings: 3, errors: 0 - see C:\rust\HarmonyConfig\logs\cgen_2026-09-27_01-35-08
 - **Monuments**: what each generation step placed, with prefab names. `2/5` means 2 of the 5 set in the config; the target is shown only when it's exact (`TargetCount` with `IgnoreWorldSizeMultiplier: true`).
 - **Custom monuments** and **Swap** appear when they're enabled, with the reason when something wasn't placed or replaced.
 - **Warnings / errors**: if there are any, look them up in the log file named on that line.
+
+**World** (at the top of the report) sums up the map: land %, islands, rivers, roads, rails, powerlines, the biome split and how many monuments of each kind. The same numbers are shown on the **Last run** tab of the editor, and saved next to the map as `<map name>.summary.json` for your own tools.
+
+If [Blocked prefabs](Main-Generator#blocked-prefabs-blocked-prefabs) or [Map requirements](Map-requirements) are on, the report has a section for each.
+
+## Maps tab
+The launcher's editor has a **Maps** tab: every map in `maps/`, newest first, with its preview, size and seed, land %, islands, rivers, monument count and a link to the report. Filter by size or by monuments the map must have (`launch_site, harbor`). Click a preview to open it full size.
+
+While a map is generating, the **Generate** tab shows a progress bar: generation steps done out of the total.

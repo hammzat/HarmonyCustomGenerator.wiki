@@ -27,8 +27,9 @@ Details: [Installation](Installation) and [First run and generation](First-run-a
 **Settings**
 - [Map Settings](Map-Settings): size limits, map name and folder
 - [Map image](Map-image): the preview
-- [Main Generator](Main-Generator): roads, rails, rivers, tunnels, tiers and biomes
-- [Monuments](Monuments): counts, distances, filters, prefab selection
+- [Main Generator](Main-Generator): land shape and volcano, roads, rails, rivers, tunnels, decor, blocked prefabs, tiers and biomes
+- [Monuments](Monuments): counts, distances, filters, prefab selection, oil rigs
+- [Map requirements](Map-requirements): monuments the map must have, reroll until it does
 
 **Your own monuments**
 - [Custom monuments](Custom-monuments): new monuments with their terrain

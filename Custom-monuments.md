@@ -21,6 +21,7 @@ Adds your own monuments made in RustEdit to the map as **new** monuments, togeth
     {
       "Enabled": true,
       "Name": "Gas station",
+      "MapMarker": true,
       "File": "gas_station.prefab",
       "Count": 2,
       "Radius": 0,
@@ -65,7 +66,8 @@ IO (wires) of the file is saved into the map and works with [CustomGenerator.Ser
 | Field | Default | Description |
 |---|---|---|
 | `Enabled` | `true` | Place this monument. A missing file turns it off with a warning |
-| `Name` | `""` | Name for the log and the map preview. Empty means the file name |
+| `Name` | `""` | Name on the in-game map, the map preview and in the log. Empty means the file name |
+| `MapMarker` | `true` | Show `Name` on the in-game map. The game names a monument only by a monument marker (`monument_marker.prefab`): the file's own markers get `Name`, and a file without one (usually a RustEdit `.prefab`) gets a marker in the center. `false` keeps the file's markers as they are |
 | `File` | `""` | File name in the custom monuments folder |
 | `Count` | `1` | How many copies to place. You may get fewer if there's no room |
 | `Radius` | `0` | Footprint radius (m). `0` means auto: the farthest prefab + 10 m, at least 20 m |
@@ -95,5 +97,5 @@ IO (wires) of the file is saved into the map and works with [CustomGenerator.Ser
 The log shows every placed copy and a summary:
 ```
 Custom monument 'Gas station' #1: 312, -845 (height 24.3, rotation 117)
-Custom monument 'Gas station': placed 2/2, radius 46m, 118 prefabs each
+Custom monument 'Gas station': placed 2/2, radius 46m, 118 prefabs each, map marker added
 ```
